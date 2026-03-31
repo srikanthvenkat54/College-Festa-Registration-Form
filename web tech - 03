@@ -1,0 +1,95 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>College Festa  Registration</title> 
+</head> 
+<body><center> 
+    <img src="clg logo.jpeg" height="125" width="750"> 
+    <hr></hr> 
+    <u> 
+   <h2>Registration Form :</h2> 
+   </u><br> 
+   </center> 
+   <!DOCTYPE html> 
+<html> 
+<head> 
+<style> 
+body{ 
+font-family: Arial; 
+background-color: lightblue; 
+} 
+.container{ 
+width:350px; 
+margin:auto; 
+background:white; 
+padding:20px; 
+border-radius:10px; 
+box-shadow:5px 5px 20px rgb(0, 0, 0); 
+} 
+h1{ 
+text-align:center; 
+} 
+input,select{ 
+width:100%; 
+padding:8px; 
+margin:10px 0; 
+} 
+button{ 
+width:100%; 
+padding:10px; 
+background-color:green; 
+color:white; 
+border:none; 
+} 
+button:hover{ 
+background-color:darkgreen; 
+} 
+#message{ 
+text-align:center; 
+margin-top:10px; 
+font-weight:bold; 
+} 
+</style> 
+</head> 
+<body> 
+<div class="container"> 
+<h1>FESTA ' 2K26</h1> 
+<label>Name</label> 
+<input type="text" id="name" placeholder="Enter your name"> 
+<label>Department</label> 
+<input type="text" id="dept" placeholder="Enter your department"> 
+<label>Competition</label> 
+<select id="event"> 
+<option value="">Select Event</option> 
+<option>Instrumental Music</option> 
+<option>Ramp Walk</option> 
+<option>Dance</option> 
+<option>Photography</option> 
+<option>Drama</option> 
+</select> 
+<button onclick="register()">Submit</button> 
+<p id="message"></p> 
+</div> 
+<script> 
+function register(){ 
+let name = document.getElementById("name").value; 
+let dept = document.getElementById("dept").value; 
+let event = document.getElementById("event").value; 
+if(name=="" || dept=="" || event=="") 
+{ 
+document.getElementById("message").innerHTML="Please fill all details"; 
+} 
+else 
+{ 
+document.getElementById("message").innerHTML = 
+"Registration successful! "+name+" registered for "+event+" event."; 
+setTimeout(function(){ 
+location.reload();   // refresh page 
+},3000); 
+} 
+} 
+</script> 
+</body> 
+</html>
